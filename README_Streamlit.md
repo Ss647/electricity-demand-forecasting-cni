@@ -50,4 +50,4 @@ Streamlit will print a local URL (normally `http://localhost:8501`) and open the
 - Random Forest feature importance is impurity-based and describes how the fitted model used predictors to reduce prediction error at tree splits; it does not establish causality. Grouped cyclical importance adds the sine and cosine importance scores for hour, weekday and month.
 - The 2024 validation period informed feature selection and model choices. The 2025 period was reserved for final testing.
 - The application is an analytical research prototype, not a live operational forecasting service. Availability timing for lagged weather, generation and wholesale-price predictors should be verified before operational claims are made.
-- Do not commit NIWA raw observations to a public repository unless the specific data licence or permission allows redistribution. Document the source and provide access instructions where required.
+- The original NIWA weather files and generated dashboard data are kept locally and are not included in this public repository in accordance with the applicable data-use and redistribution conditions.

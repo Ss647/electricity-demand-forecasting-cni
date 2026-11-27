@@ -125,10 +125,11 @@ The app reads prepared CSV/JSON exports and does not retrain the models when das
 ├── notebook_export_cell.py
 ├── notebooks/
 │   └── electricity_demand_forecasting.ipynb
-├── streamlit_data/          # generated locally; check data-use terms before publishing
+├── streamlit_data/          # generated locally; not included in the public repository
 └── data/
     └── README.md
 ```
+The dashboard data files are generated locally by running the notebook export script. They are not included in this repository because they contain processed data derived from NIWA weather observations, which are subject to data-use and redistribution conditions.
 
 ## Run the project locally
 

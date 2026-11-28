@@ -168,6 +168,16 @@ Streamlit will display a local address, normally `http://localhost:8501`.
 - **MSE:** average squared prediction error, in GWh².
 - **RMSE:** square root of MSE, in GWh; larger errors receive more weight than under MAE.
 
+
+## Live Interactive Dashboard
+
+Explore the interactive dashboard:
+
+[Open the CNI Electricity Demand Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgxyegm4yvc.streamlit.app)
+
+The dashboard allows users to explore historical electricity demand, compare forecasting models, and investigate feature selection and model performance.
+
+
 ## Limitations and future work
 
 - Taupō Airport is one representative weather station and may not describe weather variation across the entire CNI region.

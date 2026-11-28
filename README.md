@@ -173,7 +173,7 @@ Streamlit will display a local address, normally `http://localhost:8501`.
 
 Explore the interactive dashboard:
 
-[Open the CNI Electricity Demand Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgxyegm4yvc.streamlit.app)
+[Open the CNI Electricity Demand Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgyxegm4yvc.streamlit.app/)
 
 The dashboard allows users to explore historical electricity demand, compare forecasting models, and investigate feature selection and model performance.
 
